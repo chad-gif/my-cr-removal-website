@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CR Removal – Eco‑Friendly Junk Removal in North Carolina</title>
+  <style>
+    /*
+      Custom styles for the CR Removal landing page
+      Palette:
+        – Deep green:    #2E7D32
+        – Light green:   #F5F5F5
+        – White:         #FFFFFF
+        – Accent orange: #FF6F00
+    */
+    :root {
+      --deep-green: #2E7D32;
+      --light-green: #F5F5F5;
+      --white: #FFFFFF;
+      --accent: #FF6F00;
+    }
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen,
+        Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+      color: var(--deep-green);
+      background: var(--light-green);
+      line-height: 1.6;
+    }
+    h1, h2, h3, h4, h5 {
+      margin: 0 0 0.5em;
+      font-weight: 600;
+    }
+    p {
+      margin: 0 0 1em;
+    }
+    /* Hero section */
+    .hero {
+      position: relative;
+      color: var(--white);
+      text-align: center;
+      padding: 100px 20px;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      background-image: url('8be07445-6350-4f10-ace8-24aa493fbbb0.png');
+      background-size: cover;
+      background-position: center;
+      filter: brightness(0.5);
+      z-index: -1;
+    }
+    .hero h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      max-width: 700px;
+      margin: 0 auto 1.5rem;
+    }
+    .btn {
+      background: var(--accent);
+      color: var(--white);
+      padding: 15px 40px;
+      border-radius: 4px;
+      text-decoration: none;
+      font-weight: 600;
+      display: inline-block;
+      transition: background 0.2s ease;
+    }
+    .btn:hover {
+      background: #e65a00;
+    }
+    /* Sections */
+    section {
+      padding: 60px 20px;
+    }
+    .section-title {
+      text-align: center;
+      font-size: 2rem;
+      color: var(--deep-green);
+      margin-bottom: 40px;
+    }
+    /* How it works cards */
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    .step-card {
+      background: var(--white);
+      border-radius: 8px;
+      padding: 30px 20px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .step-card .icon {
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+      color: var(--deep-green);
+    }
+    .step-card h3 {
+      font-size: 1.25rem;
+      margin-bottom: 0.5rem;
+      color: var(--deep-green);
+    }
+    .step-card p {
+      font-size: 0.95rem;
+      color: #555;
+      line-height: 1.5;
+    }
+    /* Pricing list */
+    .pricing ul {
+      list-style: none;
+      padding: 0;
+      margin: 0 auto;
+      max-width: 500px;
+    }
+    .pricing li {
+      background: var(--white);
+      margin-bottom: 12px;
+      padding: 15px 20px;
+      border-left: 5px solid var(--deep-green);
+      box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .pricing li span:first-child {
+      font-weight: 500;
+    }
+    .pricing li span:last-child {
+      font-weight: 600;
+    }
+    /* Highlights section */
+    .highlights {
+      background: var(--white);
+    }
+    .highlight-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    .highlight-item {
+      text-align: center;
+      padding: 20px;
+      border-radius: 8px;
+      background: var(--light-green);
+      border: 1px solid #e0e0e0;
+    }
+    .highlight-item .icon {
+      font-size: 2rem;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+    .highlight-item h3 {
+      margin-bottom: 8px;
+      font-size: 1.2rem;
+      color: var(--deep-green);
+    }
+    .highlight-item p {
+      font-size: 0.9rem;
+      color: #555;
+    }
+    /* What we take grid */
+    .items-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    .item-card {
+      background: var(--white);
+      border-radius: 8px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    }
+    .item-card .icon {
+      font-size: 2.2rem;
+      color: var(--deep-green);
+      margin-bottom: 10px;
+    }
+    .item-card h4 {
+      font-size: 1.1rem;
+      margin-bottom: 5px;
+      color: var(--deep-green);
+    }
+    .item-card p {
+      font-size: 0.85rem;
+      color: #555;
+    }
+    /* Final call to action */
+    .cta {
+      text-align: center;
+      background: var(--deep-green);
+      color: var(--white);
+      padding: 60px 20px;
+    }
+    .cta h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+    .cta p {
+      font-size: 1rem;
+      margin-bottom: 30px;
+    }
+    .cta .btn {
+      background: var(--accent);
+      padding: 15px 35px;
+      font-size: 1.1rem;
+    }
+    @media (max-width: 600px) {
+      .hero {
+        padding: 80px 20px;
+      }
+      .hero h1 {
+        font-size: 2rem;
+      }
+      .hero p {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <h1>CR Removal – Eco‑Friendly Junk Removal</h1>
+    <p>CR Removal is North Carolina’s locally owned junk removal company. We’re committed to decluttering your space while protecting our environment by donating, recycling and responsibly disposing of your unwanted items.</p>
+    <a href="#book" class="btn">Book a Pickup</a>
+  </header>
+
+  <!-- How It Works Section -->
+  <section id="how-it-works" class="how-it-works">
+    <h2 class="section-title">How It Works</h2>
+    <div class="steps">
+      <div class="step-card">
+        <div class="icon">📅</div>
+        <h3>Schedule</h3>
+        <p>Pick a date and time that works for you. Book online or call and we’ll confirm your appointment.</p>
+      </div>
+      <div class="step-card">
+        <div class="icon">🚚</div>
+        <h3>We Haul</h3>
+        <p>Our friendly team arrives on time, lifts and loads your junk from wherever it sits – no need to move a thing.</p>
+      </div>
+      <div class="step-card">
+        <div class="icon">♻️</div>
+        <h3>Eco Disposal</h3>
+        <p>We sort, donate and recycle items whenever possible to keep reusable materials out of landfills.</p>
+      </div>
+      <div class="step-card">
+        <div class="icon">😊</div>
+        <h3>Enjoy Your Space</h3>
+        <p>Relax in your clutter‑free home or office knowing that we handled everything responsibly.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section id="pricing" class="pricing">
+    <h2 class="section-title">Transparent Pricing</h2>
+    <p style="text-align:center; max-width: 600px; margin: 0 auto 40px;">Our rates are based on the amount of space your items take up in our truck. We offer upfront quotes with no hidden fees. Below are typical price ranges in North Carolina.</p>
+    <ul>
+      <li><span>⅛ Truck Load</span><span>~$110</span></li>
+      <li><span>¼ Truck Load</span><span>~$175</span></li>
+      <li><span>3⁄8 Truck Load</span><span>~$255</span></li>
+      <li><span>½ Truck Load</span><span>~$335</span></li>
+      <li><span>¾ Truck Load</span><span>~$495</span></li>
+      <li><span>Full Truck Load</span><span>~$595</span></li>
+    </ul>
+  </section>
+
+  <!-- Highlights Section -->
+  <section id="highlights" class="highlights">
+    <h2 class="section-title">Why Choose CR Removal?</h2>
+    <div class="highlight-grid">
+      <div class="highlight-item">
+        <div class="icon">🌿</div>
+        <h3>Eco‑Friendly</h3>
+        <p>We prioritize recycling and donating usable goods to minimize waste and protect our planet.</p>
+      </div>
+      <div class="highlight-item">
+        <div class="icon">📍</div>
+        <h3>Local Service</h3>
+        <p>We’re proud to be locally owned and operated in North Carolina – supporting our community.</p>
+      </div>
+      <div class="highlight-item">
+        <div class="icon">💵</div>
+        <h3>Upfront Pricing</h3>
+        <p>Know exactly what you’ll pay before we start. No hidden charges or surprise fees – ever.</p>
+      </div>
+      <div class="highlight-item">
+        <div class="icon">💪</div>
+        <h3>Full‑Service</h3>
+        <p>From single item pickups to full property cleanouts, we do all the lifting, loading and sweeping up.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Items We Take Section -->
+  <section id="items" class="items">
+    <h2 class="section-title">What We Take</h2>
+    <div class="items-grid">
+      <div class="item-card">
+        <div class="icon">🛋️</div>
+        <h4>Furniture</h4>
+        <p>Couches, chairs, tables, mattresses and more – we’ll haul away bulky items with care.</p>
+      </div>
+      <div class="item-card">
+        <div class="icon">🔌</div>
+        <h4>Appliances</h4>
+        <p>From refrigerators and stoves to washers and dryers, we remove and recycle old appliances.</p>
+      </div>
+      <div class="item-card">
+        <div class="icon">🌿</div>
+        <h4>Yard Waste</h4>
+        <p>Branches, leaves, landscaping debris and other organic waste can be composted or mulched.</p>
+      </div>
+      <div class="item-card">
+        <div class="icon">🖥️</div>
+        <h4>Electronics</h4>
+        <p>Computers, TVs, printers and e‑waste are recycled safely to recover valuable materials.</p>
+      </div>
+      <div class="item-card">
+        <div class="icon">🔨</div>
+        <h4>Construction Debris</h4>
+        <p>Renovation cleanup including drywall, flooring, scrap wood and tiles. We ensure proper disposal.</p>
+      </div>
+      <div class="item-card">
+        <div class="icon">🏠</div>
+        <h4>And More</h4>
+        <p>Attic, basement and garage cleanouts, estate cleanouts and other miscellaneous junk removal.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final Call to Action -->
+  <section id="book" class="cta">
+    <h2>Ready to Reclaim Your Space?</h2>
+    <p>Contact CR Removal today for a free, no‑obligation quote. We serve the entire North Carolina area with fast, friendly and eco‑conscious junk removal.</p>
+    <a href="#" class="btn">Get My Free Quote</a>
+  </section>
+
+</body>
+</html>
